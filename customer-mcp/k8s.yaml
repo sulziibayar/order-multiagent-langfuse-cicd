@@ -5,8 +5,8 @@ metadata:
 data:
   CUSTOMER_DB_HOST: "mysql.default.svc.cluster.local"
   CUSTOMER_DB_PORT: "3306"
-  CUSTOMER_DB_USER: "stud01"
-  CUSTOMER_DB_NAME: "stud01"
+  CUSTOMER_DB_USER: "stud10"
+  CUSTOMER_DB_NAME: "stud10"
 
 ---
 apiVersion: v1
@@ -15,7 +15,7 @@ metadata:
   name: customer-mcp-secret
 type: Opaque
 stringData:
-  CUSTOMER_DB_PASSWORD: "stud01"
+  CUSTOMER_DB_PASSWORD: "stud10"
 
 ---
 apiVersion: apps/v1
@@ -34,7 +34,7 @@ spec:
     spec:
       containers:
         - name: customer-mcp
-          image: yklee2002/customer-mcp:latest
+          image: ulziibayarda/customer-mcp:latest
           imagePullPolicy: Always
 
           ports:
