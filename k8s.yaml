@@ -17,7 +17,7 @@ data:
 apiVersion: v1
 kind: Secret
 metadata:
-  name: langfuse-credentialsx
+  name: langfuse-credentials
 type: Opaque
 stringData:
   public-key: "pk-lf-13336859-4ccc-42c6-9fd7-49fa304a8186"
