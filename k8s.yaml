@@ -40,7 +40,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: ulziibayarda/order-multiagent:8951b5be7936e18e886409d8be3d192b2864dbe6
+        image: ulziibayarda/order-multiagent:163ed98387e026f13044d7aa006d76caff1bd2ce
         imagePullPolicy: Always
 
         ports:
